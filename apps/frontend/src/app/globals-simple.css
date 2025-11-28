@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Test if basic Tailwind is working */
+.test-red {
+  @apply bg-red-500 text-white p-4;
+}
+
+.test-blue {
+  @apply bg-blue-500 text-white p-4 rounded-lg;
+}
